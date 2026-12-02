@@ -4,7 +4,7 @@ Version:	1.16
 Release:	1
 Group:		Development/Perl
 License:	Artistic
-URL:		https://code.google.com/p/snmp-session/
+URL:		https://github.com/sleinen/snmp-session/
 Source0:	https://cpan.metacpan.org/authors/id/S/SK/SKIM/SNMP_Session-%{version}.tar.gz
 Patch:      SNMP_Session-1.13-fix-ipv6-error-messages.patch
 
